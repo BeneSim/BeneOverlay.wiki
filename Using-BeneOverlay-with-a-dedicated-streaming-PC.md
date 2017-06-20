@@ -60,7 +60,7 @@ You need to adjust the address that the html rendering will connect to in the ``
 ```javascript
 function connect(connected_callback) {
     // ADJUST THIS LINE FROM LOCALHOST TO THE GAMING PC'S IP ADDRESS
-    let wsuri = "ws://192.168.2.100:45289";
+    let wsuri = "ws://192.168.0.100:45289";
 
     let socket = new WebSocket(wsuri);
 
