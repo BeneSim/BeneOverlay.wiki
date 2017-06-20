@@ -1,5 +1,10 @@
 There are two options to use BeneOverlay with a dedicated streaming PC.
 
+For this guide we are going to assume that the following IP addresses are used, you need to adjust the IP addresses to match the ones you are using!
+
+Gaming PC: ```192.168.0.100```  
+Streaming PC: ```192.168.0.200```
+
 ## 1.) Using BeneOverlay on the streaming PC with WideFS / WPWideClient (Recommended)
 This is the recommended method. You will need a [WideFS Server license](http://secure.simmarket.com/pete-dowson-widefs7.phtml) if you are using FSUIPC for FSX/P3D. XPUIPC for X-Plane 10/11 also comes with a network communication interface which is free charge. 
 
@@ -7,11 +12,6 @@ This is the recommended method. You will need a [WideFS Server license](http://s
 TODO
 
 ### Setup using WPWideClient (X-Plane 10/11)
-For this guide we are going to assume that the following IP addresses are used, you need to adjust the IP addresses to match the ones you are using!
-
-Gaming PC: ```192.168.0.100```  
-Streaming PC: ```192.168.0.200```
-
 You will find the WPWideClient within the the zip file of XPUIPC ([Download Link](http://www.tosi-online.de/XPUIPC/XPUIPC.html)).
 
 #### XPUIPC Settings (Gaming PC)
